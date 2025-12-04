@@ -1,0 +1,40 @@
+📘 Iterables, Iterators, and Iteration in Python
+
+What is an Iterable?
+An iterable is any Python object that can be iterated over (looped through).
+These objects can return an iterator, which allows us to traverse through the elements one by one.
+
+Examples of iterables in Python:
+Lists
+Tuples
+Strings
+Dictionaries
+Sets
+Files
+
+🔹 What is an Iterator?
+An iterator is an object that implements two methods:
+
+__iter__() – This returns the iterator object itself.
+__next__() – This returns the next element in the sequence.
+If no more elements are available, it raises the StopIteration exception.
+
+In short, an iterator is used to loop through an iterable.
+
+
+🔹 What is Iteration?
+Iteration is the process of looping over an iterable object and accessing its elements one by one.
+Python provides two ways to iterate:
+Using a for loop (more common and automatic).
+Using an iterator object with __next__().
+
+
+✅Summary of Key Concepts
+
+Iterable: An object that can return an iterator (e.g., lists, strings, tuples).
+
+Iterator: An object that implements the __next__() method and can be used to traverse through the elements.
+
+Iteration: The process of looping through an iterable using an iterator (commonly with a for loop).
+
+Custom Iterators: You can create your own iterator by defining the __iter__() and __next__() methods in a class.

@@ -1,0 +1,15 @@
+✅ Conditional Statements in Python
+
+Conditional statements are used to execute certain blocks of code based on whether a condition is
+True or False.
+
+❗Important Notes
+Indentation is required (usually 4 spaces) after if, else, or elif.
+No need for parentheses around conditions.
+You can use comparison, logical, or membership operators in conditions.
+
+🔁 Summary Table
+Keyword	Use
+if	    Starts a conditional block
+elif	Checks another condition if previous is False
+else	Runs if all previous conditions fail

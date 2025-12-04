@@ -1,0 +1,18 @@
+📋 Dictionary in Python
+
+✅ Definition:
+A dictionary in Python is an unordered, mutable (changeable) collection of key-value pairs.
+Each key is unique, and it maps to a corresponding value.
+Dictionaries are indexed by their keys, unlike lists and tuples, which are indexed by integers.
+
+
+✅ Properties:
+Unordered: The items in a dictionary are not ordered.
+(As of Python 3.7+, dictionaries preserve insertion order, but it's not guaranteed in all versions).
+
+Mutable: You can change the dictionary by adding, removing, or modifying elements.
+
+Keys are unique: No two items can have the same key.
+
+Keys must be immutable: The keys can be strings, numbers, or tuples, but they must be immutable
+(e.g., lists cannot be keys).

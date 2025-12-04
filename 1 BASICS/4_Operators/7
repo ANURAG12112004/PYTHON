@@ -1,0 +1,6 @@
+Membership Operators
+Used to test if a value exists within an iterable (like a list, string, or tuple).
+
+Operator	Description	                              Example
+in	        Returns True if value is found	          a in b
+not in	    Returns True if value is not found	      a not in

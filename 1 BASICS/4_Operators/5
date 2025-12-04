@@ -1,0 +1,10 @@
+Bitwise Operators
+Used to perform bit-level operations on integers.
+
+Operator	Description	           Example
+&	        Bitwise AND	           a & b
+|	        Bitwise OR             a | b
+^	        Bitwise XOR	           a ^ b
+~          	Bitwise NOT            ~a
+<<        	Left shift             a << 1
+>>        	Right shift	           a >> 1

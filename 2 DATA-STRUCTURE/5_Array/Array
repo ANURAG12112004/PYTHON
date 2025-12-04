@@ -1,0 +1,21 @@
+Array:
+An array is a collection of items (like numbers or strings) stored together in a single variable.
+All items in an array must be of the same type (e.g., all numbers, all strings).
+
+Properties:
+Fixed Size: The size is set when the array is created and cannot be changed.
+Same Type: All elements in the array must be of the same data type.
+Indexed: Each element is accessed using an index, starting from 0.
+Contiguous Memory: Elements are stored next to each other in memory.
+Efficient Access: Elements can be accessed quickly using their index.
+Direct Access: Supports direct access to any element using its index.
+Multi-dimensional: Arrays can be multi-dimensional (e.g., 2D arrays).
+
+⚖️
+Summary: 1D vs 2D Arrays
+Feature	                   1D Array	                          2D Array
+Structure	               Linear (row)	                      Table (rows & columns)
+Access	                   arr[i]	                          arr[i][j] or arr[i, j]
+Used in	                   Simple data	                      Matrices, Grids
+Python List                [1, 2, 3]	                      [[1,2],[3,4]]
+NumPy Shape	               (n,)	                              (m, n)

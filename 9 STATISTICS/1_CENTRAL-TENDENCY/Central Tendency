@@ -1,0 +1,18 @@
+📍 What is Central Tendency?
+Central tendency refers to the center point or typical value in a dataset.
+It answers:
+👉 “What is the average or most representative value?”
+
+📊 Three Main Measures:
+| Measure    | Definition          | Best Used When                        |
+| ---------- | ------------------- | ------------------------------------- |
+| **Mean**   | Arithmetic average  | Data is **normally distributed**      |
+| **Median** | Middle value        | Data has **outliers or skewed**       |
+| **Mode**   | Most frequent value | Data is **categorical** or multimodal |
+
+| Feature               | Mean              | Median       | Mode                           |
+| --------------------- | ----------------  | -----------  | ------------------------------ |
+| Uses all values?      | ✅                | ❌           | ❌                             |
+| Affected by outliers? | ✅ Yes            | ❌ No        | ❌ No                          |
+| Always unique?        | ✅ Yes            | ✅ Yes       | ❌ Not always                  |
+| Best for?             | Symmetrical data  | Skewed data  | Categorical or repeated values  |

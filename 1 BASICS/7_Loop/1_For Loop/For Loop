@@ -1,0 +1,7 @@
+1️⃣ For Loop
+The for loop is used to iterate over a sequence (like a list, tuple, string, or range)
+and execute a block of code for each item in the sequence.
+
+Syntax:
+for variable in sequence:
+    # code block

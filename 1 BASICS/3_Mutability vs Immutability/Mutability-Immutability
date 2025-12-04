@@ -1,0 +1,17 @@
+✅ Mutable objects
+These can be changed after creation (contents can be updated in-place).
+
+✅ Immutable objects
+These cannot be changed after creation (any "change" creates a new object).
+
+🔶 Mutable Types
+list
+dict (dictionary)
+set
+bytearray
+
+🔷 Immutable Types
+int, float, bool
+str (string)
+tuple
+frozenset

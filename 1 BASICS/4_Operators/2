@@ -1,0 +1,11 @@
+1. Arithmetic Operators
+Used to perform mathematical operations.
+
+Operator	Description     	Example
++	        Addition	        a + b
+-	        Subtraction      	a - b
+*         	Multiplication   	a * b
+/	        Division (float)	a / b
+//       	Floor division	    a // b
+%       	Modulus (remainder)	a % b
+**      	Exponentiation   	a ** b

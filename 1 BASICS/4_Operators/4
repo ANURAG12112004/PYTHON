@@ -1,0 +1,7 @@
+3. Logical Operators
+Used to combine conditional statements. Returns True or False.
+
+Operator	Description	                                       Example
+and	        Returns True if both conditions are True       	a > b and b > 2
+or	        Returns True if at least one condition is True	a > b or b > 5
+not      	Reverses the result                             (inverts True to False and vice versa)

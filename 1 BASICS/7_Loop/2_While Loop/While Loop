@@ -1,0 +1,6 @@
+2️⃣ While Loop
+The while loop repeatedly executes a block of code as long as the condition is True.
+
+Syntax:
+for variable in sequence:
+    # code block

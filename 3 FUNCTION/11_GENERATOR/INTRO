@@ -1,0 +1,29 @@
+🔹 What is a Generator Function?
+A generator function is a special type of function in Python that uses the yield keyword instead of return.
+It returns a generator iterator, which produces values one at a time, on demand,
+ instead of computing them all at once and storing in memory.
+
+✅ Characteristics of Generator Functions
+Feature	                       Description
+Keyword	                       Uses yield instead of return
+Memory Efficiency              Doesn’t store all values in memory; generates on the fly
+Laziness                   	   Computes values only when needed
+Iterator Protocol        	   Generator automatically implements __iter__() and __next__()
+
+🔸 Syntax of a Generator Function
+def generator_name():
+    yield value1
+    yield value2
+    ...
+
+
+| Feature               | Iterator                                               | Generator                                            |
+| --------------------- | ------------------------------------------------------ | ---------------------------------------------------- |
+| Definition            | Object implementing `__iter__()` and `__next__()`      | Function using `yield` to produce a generator object |
+| How Created           | By creating a class with `__iter__()` and `__next__()` | By using a function with `yield` keyword             |
+| Memory Usage          | Can be memory-intensive if storing many items          | Memory-efficient; produces values lazily (on demand) |
+| Syntax                | Requires a class                                       | Uses simple function syntax with `yield`             |
+| Readable              | Less readable, more boilerplate code                   | More readable and concise                            |
+| Automatic Support     | Must manually define `__iter__()` and `__next__()`     | Automatically supports iteration                     |
+| One-time Use          | Yes                                                    | Yes (like iterator, can only be iterated once)       |
+| Return Type           | Any class that follows iterator protocol               | A generator object                                   |

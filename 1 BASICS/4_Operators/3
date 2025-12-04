@@ -1,0 +1,10 @@
+2. Comparison Operators
+Used to compare two values. Returns True or False.
+
+Operator	Description	           Example
+==	        Equal to	           a == b
+!=	        Not equal to	       a != b
+>         	Greater than	       a > b
+<        	Less than	           a < b
+>=       	Greater than or equal  a >= b
+<=        	Less than or equal	   a <= b

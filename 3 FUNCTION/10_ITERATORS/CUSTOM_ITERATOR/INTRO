@@ -1,0 +1,12 @@
+🔹 What Is a Custom Iterator?
+A custom iterator is a class that implements two special methods:
+
+__iter__() → Returns the iterator object itself
+__next__() → Returns the next value. Raises StopIteration when done
+
+🧠 Summary
+Custom iterators give full control over how iteration happens.
+They are useful when:
+You want to customize behavior
+You need stateful iteration
+You want to mimic built-in iterables like range, enumerate, etc.

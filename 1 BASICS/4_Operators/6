@@ -1,0 +1,12 @@
+Assignment Operators
+Used to assign values to variables.
+
+Operator	Description	                Example
+=	        Simple assignment	        a = b
++=        	Add and assign     	        a += b
+-=	        Subtract and assign	        a -= b
+*=	        Multiply and assign	        a *= b
+/=	        Divide and assign	        a /= b
+//=	        Floor divide and assign	    a //= b
+%=	        Modulus and assign	        a %= b
+**=	        Exponentiation and assign	a **= b
