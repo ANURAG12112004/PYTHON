@@ -3,5 +3,5 @@ print(len(s.split()))  # Output: 5
 
 """
 s.split()
-This splits the string s into a list of words using whitespace as the default separato
+This splits the string s into a list of words using whitespace as the default separate
 """

@@ -8,9 +8,7 @@ if num > 1:
             is_prime = False
             break
 
-    if is_prime:
-        print("Prime")
-    else:
-        print("Not Prime")
+if is_prime:
+    print("Prime")
 else:
     print("Not Prime")

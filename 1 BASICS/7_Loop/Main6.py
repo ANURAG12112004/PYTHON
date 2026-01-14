@@ -6,7 +6,7 @@ sum_of_powers = 0
 
 while temp > 0:
     digit = temp % 10
-    sum_of_powers += digit ** order
+    sum_of_powers = sum_of_powers + digit ** order
     temp = temp // 10
 
 if sum_of_powers == num:

@@ -1,5 +1,5 @@
 # Creating a list
-fruits = ["apple", "banana", "cherry", 1, 2]
+fruits = ["apple", "banana", "cherry"]
 
 # Accessing elements
 print("First fruit:", fruits[0])       # apple
@@ -8,16 +8,16 @@ print("First fruit:", fruits[0])       # apple
 print("\nFruits (space-separated):", *fruits)
 
 # Printing list in one line (comma-separated)
-print("\nFruits (comma-separated):", *fruits, sep=", ")
+print("\nFruits (comma-separated):", *fruits, end=", ")
 
 # Modifying a value
 fruits[1] = "blueberry"
-print("\nUpdated list:", fruits)        # ['apple', 'blueberry', 'cherry']
+print("\nUpdated list:", fruits)
 
 # Adding items
 fruits.append("orange")
 fruits.insert(1, "kiwi")
-print("\nAfter additions:", fruits)     # ['apple', 'kiwi', 'blueberry', 'cherry', 'orange']
+print("\nAfter additions:", fruits)
 
 # Removing items
 fruits.remove("cherry")

@@ -1,5 +1,14 @@
 s = "Python"
 vowels = 'aeiouAEIOU'
-v = sum(1 for i in s if i in vowels)
-c = sum(1 for i in s if i.isalpha() and i not in vowels)
-print("Vowels:", v, "Consonants:", c)  # Output: Vowels: 1 Consonants: 5
+
+v = 0
+c = 0
+
+for i in range(0, len(s)):               # Java style loop
+    ch = s[i]
+    if ch in vowels:
+        v += 1
+    elif ch.isalpha():
+        c += 1
+
+print("Vowels:", v, "Consonants:", c)
