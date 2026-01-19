@@ -1,10 +1,15 @@
-text = input("Enter a string: ")
+s = "Hello World"
 
 vowels = "aeiouAEIOU"
-count = 0
+v_count = 0
+c_count = 0
 
-for ch in text:
-    if ch in vowels:
-        count = count + 1
+for ch in s:
+    if ch.isalpha():          # ensure it's alphabet
+        if ch in vowels:
+            v_count = v_count + 1
+        else:
+            c_count = c_count + 1
 
-print("Number of vowels =", count)
+print("Vowels =", v_count)
+print("Consonants =", c_count)
